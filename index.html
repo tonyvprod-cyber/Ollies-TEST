@@ -1,83 +1,13 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<meta http-equiv="x-dns-prefetch-control" content="off">
-<meta name="viewport" content="width=device-width">
-<title>Ollie&#39;s Organics landing page</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ollie's Organics</title>
 <style>
-body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#1f1e1d;background:#fff;overflow-wrap:break-word}
-p,h1,h2,h3,h4,h5,h6,li,td,th,figcaption{unicode-bidi:plaintext}
-h1,h2,h3,h4,h5,h6{line-height:1.3}
-img{max-width:100%;height:auto}
-.crop{display:inline-block;position:relative;overflow:hidden;max-width:100%}
-.crop img{position:absolute;max-width:none}
-figure{margin:1.5rem 0}
-figcaption{color:#5e5d59;font-size:.875rem}
-[data-align=center]{display:block;margin-inline:auto;text-align:center}
-[data-align=right]{display:block;margin-left:auto;text-align:right}
-table{border-collapse:collapse;margin:1rem 0}
-th,td{border:1px solid #d1cfc5;padding:.4rem .6rem;vertical-align:top}
-th{background:#f5f4ed;text-align:start}
-table[data-door-borders] :is(th,td){border-width:0}
-table[data-door-borders=horizontal] :is(th,td){border-block-width:1px}
-pre,code{font-family:ui-monospace,monospace;font-size:.875em;background:#f5f4ed}
-pre{padding:1rem;white-space:pre-wrap}
-pre code{font-size:inherit}
-blockquote{margin-inline:0;padding-inline-start:1rem;border-inline-start:3px solid #d1cfc5}
-li>p{margin:.25rem 0}
-li[data-checked]{list-style:none}
-li[data-checked]>:is(p,h1,h2,h3,h4,h5,h6):first-child{display:inline}
-mark{background:#fde5b4}
-mark[data-color=green]{background:#c7eac5}
-mark[data-color=blue]{background:#cfe2f9}
-mark[data-color=pink]{background:#f7d3e0}
-mark[data-color=purple]{background:#e0dcf8}
-mark[data-color=grey]{background:#e1e1de}
-mark[data-color=red]{background:#f9bebe}
-mark[data-color=orange]{background:#f7d9ca}
-mark[data-color=teal]{background:#bfeee5}
-[data-bg-deep]{color-scheme:dark;color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-[data-bg-deep] a[href]{color:light-dark(#00e,#9dc8f7)}
-[data-bg-deep] code{background:#fff3;background:light-dark(#f5f4ed,#fff3)}
-a mark[data-bg-deep]{text-decoration:underline}
-[data-bg-deep] figcaption{color:inherit}
-[data-bg-deep] :is(pre,:is(mark,th,[data-bg]):not([data-bg-deep])){color-scheme:light;color:#1f1e1d}
-[data-text-color=red]{color:#a42528;color:light-dark(#a42528,#f17778)}
-[data-text-color=yellow]{color:#895902;color:light-dark(#895902,#e49c06)}
-[data-text-color=green]{color:#006c10;color:light-dark(#006c10,#53c556)}
-[data-text-color=teal]{color:#006674;color:light-dark(#006674,#00c2c9)}
-[data-text-color=purple]{color:#5437b8;color:light-dark(#5437b8,#a89af0)}
-[data-text-color=grey]{color:#5e5e5e;color:light-dark(#5e5e5e,#a4a4a4)}
-[data-text-color=orange]{color:#90370f;color:light-dark(#90370f,#f18a59)}
-[data-text-color=pink]{color:#902552;color:light-dark(#902552,#ee7fac)}
-@supports not (color:light-dark(#000,#fff)){[data-bg-deep] [data-text-color]{color:inherit}}
-[data-door-font=sans]{font-family:system-ui}
-[data-door-font=serif]{font-family:Georgia}
-[data-door-font=mono]{font-family:ui-monospace}
-[data-door-font=arial]{font-family:Arial}
-[data-door-font=courier]{font-family:Courier New}
-[data-door-font=georgia]{font-family:Georgia}
-[data-door-font=helvetica]{font-family:Helvetica}
-[data-door-font=times]{font-family:Times New Roman}
-[data-door-font=verdana]{font-family:Verdana}
-</style>
-</head>
-<body>
-<h1 id="ollies-organics-landing-page">Ollie&#39;s Organics landing page</h1>
-<p>Two files: save the first as index.html and the second as cart.html, in the same folder. Name your image files like this: logo.png, clouds.jpg (the cloudy background), gradient.png, leaf-pointed.png (left leaf), leaf-eucalyptus.png (right leaf), photo1.jpg to photo3.jpg (the circle photos), tea1.jpg to tea3.jpg (the tea pictures), and header.mp4 (your new background video).</p>
-<h2 id="indexhtml">index.html</h2>
-<pre><code class="language-html">&lt;!DOCTYPE html&gt;
-&lt;html lang=&quot;en&quot;&gt;
-&lt;head&gt;
-&lt;meta charset=&quot;UTF-8&quot;&gt;
-&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
-&lt;title&gt;Ollie&#39;s Organics&lt;/title&gt;
-&lt;style&gt;
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: Georgia, serif; color: #fff; position: relative; overflow-x: hidden;
-         background: #d4b8a0 url(&#39;clouds.jpg&#39;) center top / cover repeat-y; }
+         background: #d4b8a0 url('clouds.jpg') center top / cover repeat-y; }
 
   /* Header with video behind the logo */
   .hero { position: relative; height: 280px; background: #0d0d0d; overflow: hidden; display: flex; align-items: center; justify-content: center; }
@@ -87,7 +17,7 @@ a mark[data-bg-deep]{text-decoration:underline}
 
   /* Gradient that fades the header into the page */
   .fade { height: 120px; margin-top: -120px; position: relative; z-index: 1;
-          background: url(&#39;gradient.png&#39;) center / 100% 100% no-repeat; transform: scaleY(-1); opacity: 0.6; pointer-events: none; }
+          background: url('gradient.png') center / 100% 100% no-repeat; transform: scaleY(-1); opacity: 0.6; pointer-events: none; }
 
   /* Leaves down the sides */
   .leaf { position: absolute; z-index: 0; pointer-events: none; }
@@ -113,151 +43,83 @@ a mark[data-bg-deep]{text-decoration:underline}
   .order { background: #6f5438; color: #fff; border: none; padding: 8px 22px; font-size: 16px; cursor: pointer; }
   .order:hover { background: #8a6a48; }
   .added { display: block; height: 18px; margin-top: 8px; font-size: 13px; }
-&lt;/style&gt;
-&lt;/head&gt;
-&lt;body&gt;
+</style>
+</head>
+<body>
 
-&lt;img class=&quot;leaf leaf-left&quot; src=&quot;leaf-pointed.png&quot; alt=&quot;&quot;&gt;
-&lt;img class=&quot;leaf leaf-right&quot; src=&quot;leaf-eucalyptus.png&quot; alt=&quot;&quot;&gt;
+<img class="leaf leaf-left" src="leaf-pointed.png" alt="">
+<img class="leaf leaf-right" src="leaf-eucalyptus.png" alt="">
 
-&lt;header class=&quot;hero&quot;&gt;
-  &lt;video autoplay muted loop playsinline&gt;
-    &lt;source src=&quot;header.mp4&quot; type=&quot;video/mp4&quot;&gt;
-  &lt;/video&gt;
-  &lt;a class=&quot;cart-link&quot; href=&quot;cart.html&quot;&gt;Cart (&lt;span id=&quot;count&quot;&gt;0&lt;/span&gt;)&lt;/a&gt;
-  &lt;img class=&quot;logo&quot; src=&quot;logo.png&quot; alt=&quot;Ollie&#39;s Organics LLC&quot;&gt;
-&lt;/header&gt;
-&lt;div class=&quot;fade&quot;&gt;&lt;/div&gt;
+<header class="hero">
+  <video autoplay muted loop playsinline>
+    <source src="header.mp4" type="video/mp4">
+  </video>
+  <a class="cart-link" href="cart.html">Cart (<span id="count">0</span>)</a>
+  <img class="logo" src="logo.png" alt="Ollie's Organics LLC">
+</header>
+<div class="fade"></div>
 
-&lt;section class=&quot;intro&quot;&gt;
-  &lt;h1&gt;ROOTED IN LOVE&lt;/h1&gt;
-  &lt;h2&gt;LOVE | WHOLENESS | STRENGTH&lt;/h2&gt;
-  &lt;div class=&quot;byline&quot;&gt;By Alisa Dell F. Tuppins&lt;/div&gt;
-  &lt;div class=&quot;circles&quot;&gt;
-    &lt;img src=&quot;photo1.jpg&quot; alt=&quot;&quot;&gt;
-    &lt;img src=&quot;photo2.jpg&quot; alt=&quot;&quot;&gt;
-    &lt;img src=&quot;photo3.jpg&quot; alt=&quot;&quot;&gt;
-  &lt;/div&gt;
-  &lt;p&gt;Tea for slower moments, grown organically and blended by hand.&lt;br&gt;
-  Ollie&#39;s Organics is a small collection of organic teas made with care. Warm, iced or somewhere in between, each one is meant to be enjoyed without hurry.&lt;/p&gt;
-&lt;/section&gt;
+<section class="intro">
+  <h1>ROOTED IN LOVE</h1>
+  <h2>LOVE | WHOLENESS | STRENGTH</h2>
+  <div class="byline">By Alisa Dell F. Tuppins</div>
+  <div class="circles">
+    <img src="photo1.jpg" alt="">
+    <img src="photo2.jpg" alt="">
+    <img src="photo3.jpg" alt="">
+  </div>
+  <p>Tea for slower moments, grown organically and blended by hand.<br>
+  Ollie's Organics is a small collection of organic teas made with care. Warm, iced or somewhere in between, each one is meant to be enjoyed without hurry.</p>
+</section>
 
-&lt;section class=&quot;menu&quot;&gt;
-  &lt;h1&gt;NEW&lt;/h1&gt;
-  &lt;h3&gt;TEA MENU&lt;/h3&gt;
-  &lt;div class=&quot;teas&quot;&gt;
-    &lt;div class=&quot;tea&quot;&gt;
-      &lt;img src=&quot;tea1.jpg&quot; alt=&quot;Juicy Cranapple&quot;&gt;
-      &lt;p&gt;Juicy Cranapple&lt;/p&gt;
-      &lt;input class=&quot;qty&quot; type=&quot;number&quot; min=&quot;1&quot; value=&quot;1&quot;&gt;
-      &lt;button class=&quot;order&quot; data-name=&quot;Juicy Cranapple&quot;&gt;Order&lt;/button&gt;
-      &lt;span class=&quot;added&quot;&gt;&lt;/span&gt;
-    &lt;/div&gt;
-    &lt;div class=&quot;tea&quot;&gt;
-      &lt;img src=&quot;tea2.jpg&quot; alt=&quot;Apple Cobbler&quot;&gt;
-      &lt;p&gt;Apple Cobbler&lt;/p&gt;
-      &lt;input class=&quot;qty&quot; type=&quot;number&quot; min=&quot;1&quot; value=&quot;1&quot;&gt;
-      &lt;button class=&quot;order&quot; data-name=&quot;Apple Cobbler&quot;&gt;Order&lt;/button&gt;
-      &lt;span class=&quot;added&quot;&gt;&lt;/span&gt;
-    &lt;/div&gt;
-    &lt;div class=&quot;tea&quot;&gt;
-      &lt;img src=&quot;tea3.jpg&quot; alt=&quot;Vanilla Chai&quot;&gt;
-      &lt;p&gt;Vanilla Chai&lt;/p&gt;
-      &lt;input class=&quot;qty&quot; type=&quot;number&quot; min=&quot;1&quot; value=&quot;1&quot;&gt;
-      &lt;button class=&quot;order&quot; data-name=&quot;Vanilla Chai&quot;&gt;Order&lt;/button&gt;
-      &lt;span class=&quot;added&quot;&gt;&lt;/span&gt;
-    &lt;/div&gt;
-  &lt;/div&gt;
-&lt;/section&gt;
+<section class="menu">
+  <h1>NEW</h1>
+  <h3>TEA MENU</h3>
+  <div class="teas">
+    <div class="tea">
+      <img src="tea1.jpg" alt="Juicy Cranapple">
+      <p>Juicy Cranapple</p>
+      <input class="qty" type="number" min="1" value="1">
+      <button class="order" data-name="Juicy Cranapple">Order</button>
+      <span class="added"></span>
+    </div>
+    <div class="tea">
+      <img src="tea2.jpg" alt="Apple Cobbler">
+      <p>Apple Cobbler</p>
+      <input class="qty" type="number" min="1" value="1">
+      <button class="order" data-name="Apple Cobbler">Order</button>
+      <span class="added"></span>
+    </div>
+    <div class="tea">
+      <img src="tea3.jpg" alt="Vanilla Chai">
+      <p>Vanilla Chai</p>
+      <input class="qty" type="number" min="1" value="1">
+      <button class="order" data-name="Vanilla Chai">Order</button>
+      <span class="added"></span>
+    </div>
+  </div>
+</section>
 
-&lt;script&gt;
-  function getCart() { return JSON.parse(localStorage.getItem(&#39;olliesCart&#39;) || &#39;[]&#39;); }
+<script>
+  function getCart() { return JSON.parse(localStorage.getItem('olliesCart') || '[]'); }
   function updateCount() {
     var total = getCart().reduce(function (sum, item) { return sum + item.qty; }, 0);
-    document.getElementById(&#39;count&#39;).textContent = total;
+    document.getElementById('count').textContent = total;
   }
-  document.querySelectorAll(&#39;.order&#39;).forEach(function (btn) {
-    btn.addEventListener(&#39;click&#39;, function () {
+  document.querySelectorAll('.order').forEach(function (btn) {
+    btn.addEventListener('click', function () {
       var box = btn.parentElement;
-      var qty = Math.max(1, parseInt(box.querySelector(&#39;.qty&#39;).value, 10) || 1);
+      var qty = Math.max(1, parseInt(box.querySelector('.qty').value, 10) || 1);
       var name = btn.dataset.name;
       var cart = getCart();
       var found = cart.find(function (i) { return i.name === name; });
       if (found) { found.qty += qty; } else { cart.push({ name: name, qty: qty }); }
-      localStorage.setItem(&#39;olliesCart&#39;, JSON.stringify(cart));
-      box.querySelector(&#39;.added&#39;).textContent = &#39;Added to cart&#39;;
+      localStorage.setItem('olliesCart', JSON.stringify(cart));
+      box.querySelector('.added').textContent = 'Added to cart';
       updateCount();
     });
   });
   updateCount();
-&lt;/script&gt;
-&lt;/body&gt;
-&lt;/html&gt;</code></pre>
-<h2 id="carthtml">cart.html</h2>
-<pre><code class="language-html">&lt;!DOCTYPE html&gt;
-&lt;html lang=&quot;en&quot;&gt;
-&lt;head&gt;
-&lt;meta charset=&quot;UTF-8&quot;&gt;
-&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
-&lt;title&gt;Your Cart | Ollie&#39;s Organics&lt;/title&gt;
-&lt;style&gt;
-  body { font-family: Georgia, serif; background: #d4b8a0; color: #222; margin: 0; }
-  header { background: #0d0d0d; padding: 20px; text-align: center; }
-  header img { height: 70px; }
-  main { max-width: 600px; margin: 40px auto; padding: 0 20px; }
-  h1 { letter-spacing: 4px; margin-bottom: 24px; }
-  .row { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid #b9a89a; }
-  .row button { background: none; border: none; color: #6f5438; cursor: pointer; text-decoration: underline; }
-  .empty { font-style: italic; }
-  .actions { margin-top: 30px; display: flex; gap: 16px; align-items: center; }
-  .checkout { background: #6f5438; color: #fff; padding: 10px 26px; text-decoration: none; font-size: 16px; }
-  a.back { color: #6f5438; }
-&lt;/style&gt;
-&lt;/head&gt;
-&lt;body&gt;
-&lt;header&gt;&lt;img src=&quot;logo.png&quot; alt=&quot;Ollie&#39;s Organics LLC&quot;&gt;&lt;/header&gt;
-&lt;main&gt;
-  &lt;h1&gt;YOUR CART&lt;/h1&gt;
-  &lt;div id=&quot;items&quot;&gt;&lt;/div&gt;
-  &lt;div class=&quot;actions&quot;&gt;
-    &lt;a class=&quot;checkout&quot; id=&quot;checkout&quot; href=&quot;#&quot;&gt;Place order&lt;/a&gt;
-    &lt;a class=&quot;back&quot; href=&quot;index.html&quot;&gt;Keep shopping&lt;/a&gt;
-  &lt;/div&gt;
-&lt;/main&gt;
-
-&lt;script&gt;
-  var EMAIL = &#39;ollie.t.team@gmail.com&#39;;
-  function getCart() { return JSON.parse(localStorage.getItem(&#39;olliesCart&#39;) || &#39;[]&#39;); }
-  function save(cart) { localStorage.setItem(&#39;olliesCart&#39;, JSON.stringify(cart)); }
-
-  function render() {
-    var cart = getCart();
-    var box = document.getElementById(&#39;items&#39;);
-    box.innerHTML = &#39;&#39;;
-    if (cart.length === 0) {
-      box.innerHTML = &#39;&lt;p class=&quot;empty&quot;&gt;Your cart is empty.&lt;/p&gt;&#39;;
-      document.getElementById(&#39;checkout&#39;).style.display = &#39;none&#39;;
-      return;
-    }
-    document.getElementById(&#39;checkout&#39;).style.display = &#39;inline-block&#39;;
-    cart.forEach(function (item, i) {
-      var row = document.createElement(&#39;div&#39;);
-      row.className = &#39;row&#39;;
-      row.innerHTML = &#39;&lt;span&gt;&#39; + item.name + &#39; x &#39; + item.qty + &#39;&lt;/span&gt;&#39;;
-      var rm = document.createElement(&#39;button&#39;);
-      rm.textContent = &#39;Remove&#39;;
-      rm.onclick = function () { cart.splice(i, 1); save(cart); render(); };
-      row.appendChild(rm);
-      box.appendChild(row);
-    });
-    var lines = cart.map(function (item) { return &#39;- &#39; + item.name + &#39; x &#39; + item.qty; }).join(&#39;\n&#39;);
-    var body = &#39;Hello Ollie\&#39;s Organics,\n\nI would like to order:\n\n&#39; + lines + &#39;\n\nName:\nPhone:\nPickup or delivery address:\n\nThank you!&#39;;
-    document.getElementById(&#39;checkout&#39;).href =
-      &#39;mailto:&#39; + EMAIL + &#39;?subject=&#39; + encodeURIComponent(&#39;New Ollie\&#39;s Organics order&#39;) + &#39;&amp;body=&#39; + encodeURIComponent(body);
-  }
-  render();
-&lt;/script&gt;
-&lt;/body&gt;
-&lt;/html&gt;</code></pre>
+</script>
 </body>
 </html>
